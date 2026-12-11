@@ -87,5 +87,4 @@ These output folders contain participant-level data and are excluded from versio
 
 ## Acknowledgments
 
-The author thanks Dr. [Full Name] ([Department/Institution]) for generously sharing the AABC
-Release 2 data used in this project.
+I thank Dr. Dara Ghahremani (UCLA Department of Psychiatry & Biobehavioral Sciences and Semel Insitute for Neuroscience and Human Behavior) for generously sharing the AABC Release 2 data used in this project.
